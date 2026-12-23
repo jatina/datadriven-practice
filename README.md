@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/great_raven_8254), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [The Trip Aggregator](./practice/python/the-trip-aggregator) | Python | Medium | 2026-10-18 |
+| [Well Traveled](./practice/python/well-traveled) | Python | Medium | 2026-10-18 |
 
 <!-- datadriven:index:end -->
 
